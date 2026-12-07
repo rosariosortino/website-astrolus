@@ -2,6 +2,8 @@
 import AppFooter from "../components/AppFooter.astro";
 import AppHeader from "../components/AppHeader.astro";
 const { lang = "it", t } = Astro.props;
+const title = t?.site_title || "PG Karaoke Platinum | Regia Karaoke & AI Studio";
+const desc = t?.site_desc || "PG Karaoke Platinum per Windows e macOS Apple Silicon.";
 ---
 <!DOCTYPE html>
 <html lang={lang} class="dark">
@@ -9,7 +11,12 @@ const { lang = "it", t } = Astro.props;
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<title>YouTube Karaoke Player Pro | Platinum Project IA</title>
+		<title>{title}</title>
+		<meta name="description" content={desc} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={desc} />
+		<meta property="og:site_name" content="PG Karaoke Platinum" />
+		<meta property="og:type" content="website" />
 		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
 	</head>
 	<body class="bg-[#050505] text-white antialiased">

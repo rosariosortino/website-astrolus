@@ -1,25 +1,18 @@
 ---
-// src/components/HeroSection.astro
 import Container from "./Container.astro"
-
-// Riceviamo le traduzioni 't' dalla pagina
 const { t } = Astro.props;
 ---
 <div class="relative bg-[#050505] overflow-hidden" id="home">
-    <!-- SFONDO AMBIENTALE -->
     <div class="absolute inset-0 grid grid-cols-2 -space-x-52 opacity-20 pointer-events-none">
         <div class="blur-[120px] h-80 bg-gradient-to-br from-blue-900 to-transparent"></div>
         <div class="blur-[120px] h-60 bg-gradient-to-r from-[#FF2D55] to-transparent opacity-10"></div>
     </div>
 
-    <!-- CONTAINER ULTRA-WIDE PER LA MASSIMA ESTENSIONE -->
     <div class="w-full max-w-[1920px] mx-auto px-4 lg:px-12">
         <div class="relative pt-32 pb-20">
             
-            <!-- GRIGLIA A 3 COLONNE PERFETTAMENTE SIMMETRICA -->
             <div class="grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] items-center gap-8 lg:gap-16">
                 
-                <!-- MONITOR SINISTRO (SPINTO A SINISTRA) -->
                 <div class="hidden lg:block perspective-left">
                     <div class="screen-box border-[#00E5FF]/40 shadow-[0_0_80px_rgba(0,229,255,0.2)]">
                         <img src="/player-full.png" class="slide-img anim-delay-0" alt="Player" />
@@ -31,18 +24,16 @@ const { t } = Astro.props;
                     </div>
                 </div>
 
-                <!-- LOGO CENTRALE (IL PERNO) -->
                 <div class="relative z-10 w-[300px] md:w-[400px] lg:w-[450px] mx-auto group">
                     <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-[#00E5FF] to-[#FF2D55] blur-[100px] opacity-30 animate-pulse"></div>
                     <img 
                         src="/logo-platinum.png" 
-                        alt="Logo Platinum" 
+                        alt="Logo PG Karaoke Platinum" 
                         class="relative z-10 mx-auto transition-transform duration-1000 group-hover:scale-110" 
                         style="filter: drop-shadow(0 0 50px rgba(0,229,255,0.5));"
                     />
                 </div>
 
-                <!-- MONITOR DESTRO (SPINTO A DESTRA) -->
                 <div class="hidden lg:block perspective-right">
                     <div class="screen-box border-[#FF2D55]/40 shadow-[0_0_80px_rgba(255,45,85,0.2)]">
                         <img src="/web.jpg" class="slide-img anim-delay-0" alt="Web App" />
@@ -56,7 +47,6 @@ const { t } = Astro.props;
 
             </div>
 
-            <!-- TESTI E MANIFESTO TRADOTTI -->
             <div class="text-center mt-24">
                 <div class="max-w-4xl mx-auto">
                     <h2 class="text-[#FF2D55] font-black text-lg md:text-xl uppercase tracking-[0.5em] mb-6 italic opacity-90">
@@ -81,30 +71,139 @@ const { t } = Astro.props;
                     </div>
                 </div>
 
-                <!-- PULSANTI CON LINK DOMINIO PERSONALIZZATO -->
-                <div class="flex flex-wrap justify-center gap-y-4 gap-x-6 mb-12">
-                    {/* Tasto Verde - Installer del Player */}
-                    <a href="https://download.youtubekaraokeplayerpro.com/PG_Karaoke_Platinum_Setup.exe" class="btn-platinum-green">
-                        <span>{t.btn_setup}</span>
-                    </a>
+                {/* SEZIONE DOWNLOAD INTELLIGENTE OS (MACOS VS WINDOWS) */}
+                <div id="download" class="scroll-mt-28 mb-12">
+                    
+                    {/* PANNELLO MACOS (Visibile automaticamente su Mac) */}
+                    <div id="os-panel-mac" class="hidden">
+                        <div class="flex flex-wrap justify-center gap-y-4 gap-x-6 mb-5">
+                            <a id="btn-download-mac" href="https://download.youtubekaraokeplayerpro.com/PG_Karaoke_Platinum_AppleSilicon.dmg" class="btn-platinum-green">
+                                <span> {t.btn_setup_mac}</span>
+                            </a>
+                            <button type="button" id="btn-open-mac-guide" class="btn-platinum-cyan cursor-pointer bg-transparent">
+                                <span>🛡️ {t.mac_guide_btn}</span>
+                            </button>
+                        </div>
+                        <p class="text-[#00E5FF] text-xs font-bold tracking-widest uppercase mb-3">
+                            {t.os_badge_mac}
+                        </p>
+                        <button type="button" id="btn-switch-to-win" class="text-gray-400 hover:text-white underline text-xs tracking-wider uppercase transition cursor-pointer bg-transparent border-0">
+                            {t.switch_to_win}
+                        </button>
+                    </div>
 
-                    {/* Tasto Azzurro - Installer del Motore IA */}
-                    <a href="https://download.youtubekaraokeplayerpro.com/installer_motore.exe" class="btn-platinum-cyan">
-                        <span>{t.btn_ia}</span>
-                    </a>
+                    {/* PANNELLO WINDOWS (Default + Visibile automaticamente su Windows) */}
+                    <div id="os-panel-win">
+                        <div class="flex flex-wrap justify-center gap-y-4 gap-x-6 mb-5">
+                            <a href="https://download.youtubekaraokeplayerpro.com/PG_Karaoke_Platinum_Setup.exe" class="btn-platinum-green">
+                                <span>{t.btn_setup_win || t.btn_setup}</span>
+                            </a>
+                            <a href="https://download.youtubekaraokeplayerpro.com/installer_motore.exe" class="btn-platinum-cyan">
+                                <span>{t.btn_ia}</span>
+                            </a>
+                        </div>
+                        <p class="text-[#00E5FF] text-xs font-bold tracking-widest uppercase mb-3">
+                            {t.os_badge_win}
+                        </p>
+                        <button type="button" id="btn-switch-to-mac" class="text-gray-400 hover:text-white underline text-xs tracking-wider uppercase transition cursor-pointer bg-transparent border-0">
+                            {t.switch_to_mac}
+                        </button>
+                    </div>
+
                 </div>
 
                 <p class="text-gray-600 text-[10px] uppercase tracking-[0.6em] font-bold">
-                    MP4 • AVI • MKV • MP3+G • CDG • KFN • ZIP
+                    MP4 • AVI • MKV • MP3+G • CDG • KFN • RSI • ZIP
                 </p>
             </div>
 
         </div>
     </div>
+
+    {/* MODAL GATEKEEPER PER PRIMA APERTURA MACOS */}
+    <div id="mac-gatekeeper-modal" class="hidden fixed inset-0 z-[200] bg-black/85 backdrop-blur-md overflow-y-auto">
+        <div class="flex min-h-full items-center justify-center p-4">
+            <div class="relative w-full max-w-xl rounded-3xl bg-[#0d0d0d] border-2 border-[#00E5FF]/50 shadow-[0_0_80px_rgba(0,229,255,0.25)] p-8 text-left">
+                <button type="button" id="btn-close-mac-modal" class="absolute top-5 right-5 text-gray-400 hover:text-white text-2xl font-bold leading-none cursor-pointer bg-transparent border-0">
+                    &times;
+                </button>
+                <div class="text-[#00E5FF] text-xs font-black uppercase tracking-[0.3em] mb-2">
+                    macOS Gatekeeper
+                </div>
+                <h3 class="text-white text-2xl font-black italic uppercase tracking-tight mb-3">
+                    {t.mac_modal_title}
+                </h3>
+                <p class="text-gray-400 text-sm mb-6">
+                    {t.mac_modal_sub}
+                </p>
+                <div class="space-y-4 mb-8">
+                    <div class="p-4 rounded-xl bg-white/5 border border-white/10 text-gray-200 text-sm leading-relaxed">
+                        {t.mac_step1}
+                    </div>
+                    <div class="p-4 rounded-xl bg-white/5 border border-[#00E5FF]/30 text-white text-sm font-semibold leading-relaxed">
+                        {t.mac_step2}
+                    </div>
+                    <div class="p-4 rounded-xl bg-white/5 border border-[#FF2D55]/30 text-gray-200 text-sm leading-relaxed">
+                        {t.mac_step3}
+                    </div>
+                </div>
+                <button type="button" id="btn-ok-mac-modal" class="w-full py-3.5 rounded-xl bg-[#00E676] text-black font-black uppercase tracking-widest text-sm hover:shadow-[0_0_30px_rgba(0,230,118,0.5)] transition cursor-pointer border-0">
+                    {t.mac_modal_close}
+                </button>
+            </div>
+        </div>
+    </div>
 </div>
 
+<script is:inline>
+(function () {
+    var ua = (navigator.userAgent || "").toLowerCase();
+    var plat = (navigator.platform || "").toLowerCase();
+    var isMac = plat.indexOf("mac") !== -1 || (ua.indexOf("macintosh") !== -1 && ua.indexOf("iphone") === -1 && ua.indexOf("ipad") === -1);
+
+    var macPanel = document.getElementById("os-panel-mac");
+    var winPanel = document.getElementById("os-panel-win");
+    var modal = document.getElementById("mac-gatekeeper-modal");
+
+    function showMac() {
+        if (macPanel) macPanel.classList.remove("hidden");
+        if (winPanel) winPanel.classList.add("hidden");
+    }
+    function showWin() {
+        if (winPanel) winPanel.classList.remove("hidden");
+        if (macPanel) macPanel.classList.add("hidden");
+    }
+    function openModal() {
+        if (modal) modal.classList.remove("hidden");
+    }
+    function closeModal() {
+        if (modal) modal.classList.add("hidden");
+    }
+
+    if (isMac) { showMac(); } else { showWin(); }
+
+    var toWin = document.getElementById("btn-switch-to-win");
+    var toMac = document.getElementById("btn-switch-to-mac");
+    var dlMac = document.getElementById("btn-download-mac");
+    var openGuide = document.getElementById("btn-open-mac-guide");
+    var closeBtn = document.getElementById("btn-close-mac-modal");
+    var okBtn = document.getElementById("btn-ok-mac-modal");
+
+    if (toWin) toWin.addEventListener("click", showWin);
+    if (toMac) toMac.addEventListener("click", showMac);
+    if (dlMac) dlMac.addEventListener("click", function () {
+        setTimeout(openModal, 250);
+    });
+    if (openGuide) openGuide.addEventListener("click", openModal);
+    if (closeBtn) closeBtn.addEventListener("click", closeModal);
+    if (okBtn) okBtn.addEventListener("click", closeModal);
+    if (modal) modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal();
+    });
+})();
+</script>
+
 <style>
-    /* MONITOR LATERALI IMMENSI E LEGGIBILI */
     .screen-box {
         @apply relative w-full aspect-video rounded-[2rem] border-2 overflow-hidden bg-[#0d0d0d];
     }
@@ -114,8 +213,6 @@ const { t } = Astro.props;
     .screen-label {
         @apply absolute bottom-6 left-8 text-[12px] font-black uppercase tracking-[0.5em];
     }
-
-    /* ANIMAZIONE FLUIDA */
     .slide-img { 
         @apply absolute inset-0 w-full h-full object-cover opacity-0 transition-all duration-1000; 
         animation: cycleFour 16s infinite; 
@@ -130,11 +227,9 @@ const { t } = Astro.props;
         25%, 100% { opacity: 0; transform: scale(1.05); }
     }
 
-    /* PROSPETTIVA 3D BILANCIATA PER LA MASSIMA GRANDEZZA */
     .perspective-left { transform: perspective(2000px) rotateY(10deg); }
     .perspective-right { transform: perspective(2000px) rotateY(-10deg); }
 
-    /* PULSANTI */
     .btn-platinum-green { @apply relative flex h-14 w-full items-center justify-center px-10 transition-all duration-300 sm:w-max border-2 border-[#00E676] bg-[#00E676] text-black font-black uppercase tracking-widest text-base hover:shadow-[0_0_50px_rgba(0,230,118,0.6)] hover:scale-105; }
-    .btn-platinum-cyan { @apply relative flex h-16 w-full items-center justify-center px-10 transition-all duration-300 sm:w-max border-2 border-[#00E5FF] text-[#00E5FF] font-black uppercase tracking-widest text-base hover:bg-[#00E5FF]/10 hover:shadow-[0_0_40px_rgba(0,229,255,0.4)] hover:scale-105; }
+    .btn-platinum-cyan { @apply relative flex h-14 w-full items-center justify-center px-10 transition-all duration-300 sm:w-max border-2 border-[#00E5FF] text-[#00E5FF] font-black uppercase tracking-widest text-base hover:bg-[#00E5FF]/10 hover:shadow-[0_0_40px_rgba(0,229,255,0.4)] hover:scale-105; }
 </style>
