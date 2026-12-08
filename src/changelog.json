@@ -1,0 +1,10 @@
+{
+  "windows": [],
+  "macos": [
+    {
+      "version": "27.0",
+      "date": "2026-12-08",
+      "notes": "• Nuovo Sub-Mixer Multitraccia 4 Canali unificato (Base, Cori, VG1, VG2 sincronizzati al millesimo, -75% CPU)\n• CrazyMix Karaoke-Safe: transizioni fluide sulle basi multitraccia/karaoke senza sfasare i testi né tagliare l'intro\n• Nuovo motore Transpose nativo Apple CoreAudio (AUNewTimePitch / Logic Pro Engine) con bypass a 0% CPU\n• Nuovo sistema di aggiornamenti dedicati macOS / Windows con note di rilascio integrate"
+    }
+  ]
+}
