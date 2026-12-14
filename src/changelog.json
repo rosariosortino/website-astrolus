@@ -8,6 +8,11 @@
   ],
   "macos": [
     {
+      "version": "29.0",
+      "date": "2026-12-14",
+      "notes": "• Migliorata la grafica e la stabilità della tombola\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "28.0",
       "date": "2026-12-13",
       "notes": "• Migliorata stabilità\n• Introdotto Studio-Band\n• Ottimizzazioni generali prestazioni"
