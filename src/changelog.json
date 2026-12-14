@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "29.0",
+      "date": "2026-12-14",
+      "notes": "• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "28.0",
       "date": "2026-12-14",
       "notes": "• Aggiunto Studio-Band\n• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
