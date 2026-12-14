@@ -1,6 +1,7 @@
 ---
 import videos from "../videos.json";
 import changelog from "../changelog.json";
+import news from "../news.json";
 
 const { lang = "it" } = Astro.props;
 
@@ -13,6 +14,8 @@ const labels = {
     clTitle: "Ultime Novità & Aggiornamenti",
     winTitle: "Windows",
     macTitle: "macOS Apple Silicon",
+    newsBadge: "NEWS & ANNUNCI",
+    newsTitle: "Ultime Notizie dal Palco",
   },
   en: {
     vidBadge: "VIDEO SHOWCASE",
@@ -22,6 +25,8 @@ const labels = {
     clTitle: "Latest Updates & Changelog",
     winTitle: "Windows",
     macTitle: "macOS Apple Silicon",
+    newsBadge: "NEWS & ANNOUNCEMENTS",
+    newsTitle: "Latest Stage News",
   },
   es: {
     vidBadge: "VIDEO SHOWCASE",
@@ -31,6 +36,8 @@ const labels = {
     clTitle: "Últimas Actualizaciones",
     winTitle: "Windows",
     macTitle: "macOS Apple Silicon",
+    newsBadge: "NOTICIAS",
+    newsTitle: "Últimas Noticias",
   },
   fr: {
     vidBadge: "DÉMOS VIDÉO",
@@ -40,6 +47,8 @@ const labels = {
     clTitle: "Dernières Mises à Jour",
     winTitle: "Windows",
     macTitle: "macOS Apple Silicon",
+    newsBadge: "ACTUALITÉS",
+    newsTitle: "Dernières Nouvelles",
   },
   de: {
     vidBadge: "VIDEO SHOWCASE",
@@ -49,6 +58,8 @@ const labels = {
     clTitle: "Neueste Updates & Änderungen",
     winTitle: "Windows",
     macTitle: "macOS Apple Silicon",
+    newsBadge: "NEUIGKEITEN",
+    newsTitle: "Aktuelle News",
   },
   pt: {
     vidBadge: "VÍDEO SHOWCASE",
@@ -58,11 +69,14 @@ const labels = {
     clTitle: "Últimas Atualizações",
     winTitle: "Windows",
     macTitle: "macOS Apple Silicon",
+    newsBadge: "NOTÍCIAS",
+    newsTitle: "Últimas Notícias",
   },
 };
 
 const L = labels[lang] || labels.it;
 const videoItems = Array.isArray(videos) ? videos : [];
+const newsItems = Array.isArray(news) ? news : [];
 const winNotes = Array.isArray(changelog?.windows) ? changelog.windows.slice(0, 3) : [];
 const macNotes = Array.isArray(changelog?.macos) ? changelog.macos.slice(0, 3) : [];
 const hasChangelog = winNotes.length > 0 || macNotes.length > 0;
@@ -169,6 +183,52 @@ const hasChangelog = winNotes.length > 0 || macNotes.length > 0;
             </div>
           </div>
         )}
+      </div>
+    </div>
+  </section>
+)}
+
+{newsItems.length > 0 && (
+  <section id="news" class="py-12">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block px-4 py-1 mb-3 text-xs font-bold tracking-widest uppercase rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+          {L.newsBadge}
+        </span>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-white">{L.newsTitle}</h2>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {newsItems.map((item) => (
+          <article class="rounded-2xl overflow-hidden bg-gray-900/80 border border-gray-800 hover:border-amber-400/50 transition shadow-xl flex flex-col">
+            {item.image && (
+              <div class="w-full aspect-video bg-black overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            )}
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                {item.tag && (
+                  <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                    {item.tag}
+                  </span>
+                )}
+                {item.date && (
+                  <span class="text-xs text-gray-400">{item.date}</span>
+                )}
+              </div>
+              <h3 class="text-lg font-bold text-white leading-snug">{item.title}</h3>
+              {item.body && (
+                <p class="mt-2 text-sm text-gray-300 leading-relaxed whitespace-pre-line">{item.body}</p>
+              )}
+            </div>
+          </article>
+        ))}
       </div>
     </div>
   </section>
