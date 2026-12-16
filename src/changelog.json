@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "32.0",
+      "date": "2026-12-16",
+      "notes": "• Inserito Convertitore Universale di tutti i formati supportati\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "31.0",
       "date": "2026-12-16",
       "notes": "• Introdotto editor karaoke manuale su oneclick\n• Anteprima con voce cantante selezionabile\n• Ottimizzazioni generali prestazioni"
