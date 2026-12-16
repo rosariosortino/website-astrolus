@@ -28,6 +28,11 @@
   ],
   "macos": [
     {
+      "version": "32.0",
+      "date": "2026-12-16",
+      "notes": "• Migliorata stabilità audio multitraccia 4 canali\n• CrazyMix intelligente Karaoke-Safe\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "31.0",
       "date": "2026-12-16",
       "notes": "• Introdotto editor karaoke manuale su oneclick\n• Anteprima con voce cantante selezionabile\n• Ottimizzazioni generali prestazioni"
