@@ -23,6 +23,11 @@
   ],
   "macos": [
     {
+      "version": "31.0",
+      "date": "2026-12-16",
+      "notes": "• Introdotto editor karaoke manuale su oneclick\n• Anteprima con voce cantante selezionabile\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "29.0",
       "date": "2026-12-14",
       "notes": "• Migliorata la grafica e la stabilità della tombola\n• Ottimizzazioni generali prestazioni"
