@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "31.0",
+      "date": "2026-12-16",
+      "notes": "• Introdotto editor karaoke manuale su oneclick\n• Anteprima con voce cantante selezionabile\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "30.0",
       "date": "2026-12-15",
       "notes": "• nuova funzionalità di creazione basi .kfn\n• Migliorata la funzione oneclick con sincro ferreo utilizzando MVSEP ensamble\n• Ottimizzazioni generali prestazioni"
