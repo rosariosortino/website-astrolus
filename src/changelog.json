@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "34.0",
+      "date": "2026-12-18",
+      "notes": "• Studio Band potenziato con songbook e accordi e spartiti professionali\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "33.0",
       "date": "2026-12-17",
       "notes": "• Distribuzione Ufficiale Versione Freeware.\n•  Completamento Studio Band Leggio Elettronico, partiture\n• Ottimizzazioni generali prestazioni"
