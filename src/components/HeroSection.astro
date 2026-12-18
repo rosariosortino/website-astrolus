@@ -49,10 +49,15 @@ const { t } = Astro.props;
 
             <div class="text-center mt-24">
                 <div class="max-w-4xl mx-auto">
-                    <h2 class="text-[#FF2D55] font-black text-base md:text-lg uppercase tracking-[0.35em] mb-6 italic opacity-95">
+                    <p class="text-[#FF2D55] font-black text-base md:text-lg uppercase tracking-[0.35em] mb-4 italic opacity-95">
                         {t.hero_stop}
-                    </h2>
+                    </p>
                     <h1 class="text-white font-black text-4xl md:text-6xl uppercase italic tracking-tighter leading-tight mb-8">
+                        {t.hero_seo_kicker && (
+                          <span class="block text-xs md:text-sm text-[#00E5FF] tracking-[0.3em] mb-3 not-italic font-extrabold">
+                            {t.hero_seo_kicker}
+                          </span>
+                        )}
                         {t.hero_title} <br/>
                         <span class="text-[#00E5FF] drop-shadow-[0_0_15px_rgba(0,229,255,0.5)]">{t.hero_accent}</span>
                     </h1>

@@ -1,6 +1,6 @@
 {
   "it": {
-    "hero_stop": "NUOVA GENERAZIONE V34.0 • WINDOWS & MACOS APPLE SILICON",
+    "hero_stop": "FREEWARE • NUOVA GENERAZIONE V34.0 • WINDOWS & MACOS APPLE SILICON",
     "hero_title": "NON È PIÙ UN PLAYER.",
     "hero_accent": "È UNA REGIA CONCERTI CON IA.",
     "hero_quote": "\"Dual-Deck con DAW Apple Metal 60 FPS, separazione vocale RoFormer a 4 canali, CrazyMix Beat-Sync, giochi live da sala e Tunnel 5G integrato.\"",
@@ -51,7 +51,7 @@
     "why_p1": "Nativo Windows & macOS Apple Silicon: compilato arm64 su GPU Apple Metal 60 FPS e BASS 4-Canali — zero emulatori.",
     "why_p2": "Regia 100% Automatica: CrazyMix Beat-Sync, Auto-Level -14 LUFS, Tag Mute e DJ Virtuale gestiscono il palco da soli.",
     "why_p3": "Pubblico Protagonista: Prenotazioni via Tunnel 5G integrato, Social Emoji Live, Tombola, Quiz e Gara Canora in sala.",
-    "why_p4": "Nato dal Palco Reale: Standard .RSI AES-256, zero abbonamenti obbligatori e controllo totale sulla tua libreria.",
+    "why_p4": "100% Freeware dal Palco Reale: Standard .RSI AES-256, zero abbonamenti, zero costi nascosti e controllo totale sulla tua libreria.",
     "footer_support": "Supporto Tecnico",
     "nav_features": "FUNZIONI",
     "nav_software": "SOFTWARE",
@@ -60,24 +60,21 @@
     "footer": {
       "terms": "Termini di Servizio",
       "privacy": "Privacy Policy",
-      "refund": "Politica di Rimborso",
       "copyright": "© 2026 PG Karaoke Platinum.",
-      "merchant": "Licenza Professionale Lifetime B2B • Supporto Diretto"
+      "merchant": "100% Freeware Desktop Suite • Supporto Diretto"
     },
     "legal": {
       "terms_title": "Termini di Servizio",
       "privacy_title": "Privacy Policy",
-      "refund_title": "Politica di Rimborso",
-      "terms_content": "Benvenuto in PG Karaoke Platinum. L'uso del software implica l'accettazione dei termini di licenza a vita B2B.",
-      "privacy_content": "Raccogliamo solo i dati necessari alla gestione della licenza (Email e ID Macchina).",
-      "refund_content": "Rimborso garantito entro 14 giorni in caso di accertata incompatibilità tecnica."
+      "terms_content": "<p>Benvenuto in <strong>PG Karaoke Platinum</strong>.</p><p>PG Karaoke Platinum è distribuito gratuitamente come software <strong>Freeware</strong> (senza abbonamenti né costi di licenza) per Windows e macOS Apple Silicon.</p><p>Il software viene fornito &ldquo;così com&apos;è&rdquo;. L&apos;utente è responsabile dei file audio, video e delle basi musicali utilizzati durante le proprie sessioni.</p>",
+      "privacy_content": "<p><strong>PG Karaoke Platinum</strong> rispetta la tua privacy: il software è 100% freeware, funziona completamente <strong>offline</strong> e non richiede registrazione, account o chiavi di licenza.</p><p>Non raccogliamo né vendiamo dati personali dagli utenti del programma. Se ci contatti volontariamente via email per supporto tecnico o richieste OEM, utilizziamo il tuo indirizzo solo per risponderti.</p>"
     },
-    "site_title": "PG Karaoke Platinum | Regia Karaoke & AI Studio (Windows & macOS)",
-    "site_desc": "PG Karaoke Platinum: il software professionale di regia karaoke con separazione AI Demucs v4, DJ Virtuale e Web Server QR per Windows e macOS Apple Silicon.",
-    "btn_setup_win": "SCARICA PER WINDOWS (.EXE)",
-    "btn_setup_mac": "SCARICA PER MAC (APPLE SILICON)",
-    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Tutto incluso",
-    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit)",
+    "site_title": "PG Karaoke Platinum | Software Karaoke Gratis con AI (Win & Mac)",
+    "site_desc": "Scarica gratis PG Karaoke Platinum: software karaoke freeware professionale con rimozione voce AI Demucs v4 e RoFormer offline, doppio deck, CDG/KFN/MIDI/RSI e server QR per Windows e Mac.",
+    "btn_setup_win": "SCARICA GRATIS PER WINDOWS (.EXE)",
+    "btn_setup_mac": "SCARICA GRATIS PER MAC (APPLE SILICON)",
+    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Tutto incluso • 100% Freeware",
+    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit) • 100% Freeware",
     "switch_to_win": "Usi Windows? Scarica la versione .EXE",
     "switch_to_mac": "Usi un Mac? Scarica per macOS Apple Silicon (.DMG)",
     "mac_guide_btn": "Come aprire al primo avvio su macOS?",
@@ -108,10 +105,11 @@
     "feat_social_title": "Live Social Emoji & Ticker",
     "feat_social_desc": "Reazioni live stile TikTok lanciate dal pubblico sul maxischermo + Banner scorrevole personalizzabile.",
     "feat_lyrics_title": "Cloud Lyrics & Filler",
-    "feat_lyrics_desc": "Ricerca automatica testi sincronizzati (LRCLib + OpenAI Whisper) e sottofondo musicale crossfade continuo."
+    "feat_lyrics_desc": "Ricerca automatica testi sincronizzati (LRCLib + OpenAI Whisper) e sottofondo musicale crossfade continuo.",
+    "hero_seo_kicker": "SOFTWARE KARAOKE GRATIS CON AI • WINDOWS & MACOS"
   },
   "es": {
-    "hero_stop": "NUEVA GENERACIÓN V34.0 • WINDOWS Y MACOS APPLE SILICON",
+    "hero_stop": "FREEWARE • NUEVA GENERACIÓN V34.0 • WINDOWS Y MACOS APPLE SILICON",
     "hero_title": "YA NO ES SOLO UN REPRODUCTOR.",
     "hero_accent": "ES UNA DIRECCIÓN DE SHOW CON IA.",
     "hero_quote": "\"Dual-Deck con DAW Apple Metal a 60 FPS, separación vocal RoFormer de 4 canales, CrazyMix Beat-Sync, juegos en vivo y Túnel 5G integrado.\"",
@@ -162,7 +160,7 @@
     "why_p1": "Nativo Windows y macOS Apple Silicon: compilado arm64 en Apple Metal 60 FPS y BASS 4-Canales — cero emuladores.",
     "why_p2": "Dirección 100% Automática: CrazyMix Beat-Sync, Auto-Level -14 LUFS, Tag Mute y DJ Virtual llevan el show solos.",
     "why_p3": "Público Protagonista: Reservas por Túnel 5G, Social Emojis en vivo, Bingo, Quiz Musical y Concurso de Canto.",
-    "why_p4": "Creado en Escenarios Reales: Estándar .RSI AES-256, sin suscripciones forzadas y control total de tu música.",
+    "why_p4": "100% Freeware de Escenarios Reales: Estándar .RSI AES-256, cero suscripciones, sin pagos y control total de tu música.",
     "footer_support": "Soporte Técnico",
     "nav_features": "FUNCIONES",
     "nav_software": "SOFTWARE",
@@ -171,24 +169,21 @@
     "footer": {
       "terms": "Términos de Servicio",
       "privacy": "Privacidad",
-      "refund": "Reembolso",
       "copyright": "© 2026 PG Karaoke Platinum.",
-      "merchant": "Licencia Profesional Lifetime B2B • Soporte Directo"
+      "merchant": "100% Freeware Desktop Suite • Soporte Directo"
     },
     "legal": {
       "terms_title": "Términos de Servicio",
       "privacy_title": "Privacidad",
-      "refund_title": "Reembolso",
-      "terms_content": "Bienvenido a PG Karaoke Platinum. El uso del software implica la aceptación de la licencia de por vida.",
-      "privacy_content": "Solo procesamos datos para la activación de la licencia.",
-      "refund_content": "Garantía de devolución de 14 días por fallos técnicos."
+      "terms_content": "<p>Bienvenido a <strong>PG Karaoke Platinum</strong>.</p><p>PG Karaoke Platinum se distribuye gratuitamente como software <strong>Freeware</strong> (sin suscripciones ni licencias de pago) para Windows y macOS Apple Silicon.</p><p>El software se entrega &ldquo;tal cual&rdquo;. El usuario es responsable del contenido multimedia utilizado.</p>",
+      "privacy_content": "<p><strong>PG Karaoke Platinum</strong> respeta tu privacidad: es un programa 100% freeware que funciona <strong>offline</strong> y no solicita registro ni activación de licencia.</p><p>No recopilamos ni vendemos datos personales. Si nos escribes por correo electrónico, solo usaremos tu dirección para responderte.</p>"
     },
-    "site_title": "PG Karaoke Platinum | Dirección Karaoke & AI Studio (Windows & macOS)",
-    "site_desc": "PG Karaoke Platinum: software profesional de karaoke con separación IA Demucs v4, DJ Virtual y Web Server QR para Windows y macOS Apple Silicon.",
-    "btn_setup_win": "DESCARGAR PARA WINDOWS (.EXE)",
-    "btn_setup_mac": "DESCARGAR PARA MAC (APPLE SILICON)",
-    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Todo incluido",
-    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit)",
+    "site_title": "PG Karaoke Platinum | Software Karaoke Gratis con IA (Win & Mac)",
+    "site_desc": "Descarga gratis PG Karaoke Platinum: software de karaoke freeware profesional con separación vocal IA Demucs v4 y RoFormer offline, doble deck, CDG/KFN/MIDI y servidor QR para Windows y Mac.",
+    "btn_setup_win": "DESCARGAR GRATIS PARA WINDOWS (.EXE)",
+    "btn_setup_mac": "DESCARGAR GRATIS PARA MAC (APPLE SILICON)",
+    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Todo incluido • 100% Freeware",
+    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit) • 100% Freeware",
     "switch_to_win": "¿Usas Windows? Descarga la versión .EXE",
     "switch_to_mac": "¿Usas Mac? Descarga para macOS Apple Silicon (.DMG)",
     "mac_guide_btn": "¿Cómo abrir por primera vez en macOS?",
@@ -219,10 +214,11 @@
     "feat_social_title": "Live Social Emoji & Ticker",
     "feat_social_desc": "Reacciones tipo TikTok del público en pantalla gigante + marquesina deslizante personalizable.",
     "feat_lyrics_title": "Cloud Lyrics & Filler",
-    "feat_lyrics_desc": "Búsqueda automática de letras sincronizadas (LRCLib + Whisper) y música ambiente sin cortes."
+    "feat_lyrics_desc": "Búsqueda automática de letras sincronizadas (LRCLib + Whisper) y música ambiente sin cortes.",
+    "hero_seo_kicker": "SOFTWARE KARAOKE GRATIS CON IA • WINDOWS & MACOS"
   },
   "en": {
-    "hero_stop": "NEXT-GEN V34.0 • WINDOWS & MACOS APPLE SILICON",
+    "hero_stop": "FREEWARE • NEXT-GEN V34.0 • WINDOWS & MACOS APPLE SILICON",
     "hero_title": "NOT JUST A PLAYER.",
     "hero_accent": "AN AI-POWERED LIVE STAGE DIRECTOR.",
     "hero_quote": "\"Dual-Deck with 60 FPS Apple Metal DAW, 4-channel RoFormer stem separation, CrazyMix Beat-Sync, live crowd games and built-in 5G Tunnel.\"",
@@ -273,7 +269,7 @@
     "why_p1": "Native Windows & macOS Apple Silicon: arm64 build with 60 FPS Apple Metal GPU & 4-Ch BASS — zero emulators.",
     "why_p2": "100% Automated Stage: CrazyMix Beat-Sync, -14 LUFS Auto-Level, Tag Mute and AI Host run the show smoothly.",
     "why_p3": "Crowd Engagement Revolution: 5G Tunnel bookings, Live Social Emojis, Bingo, Music Quiz & Singing Contest.",
-    "why_p4": "Built on Real Stages: Open .RSI AES-256 standard, no forced subscriptions, total control of your library.",
+    "why_p4": "100% Freeware Built for Real Stages: Open .RSI AES-256 standard, zero subscriptions, no paywalls, total control of your library.",
     "footer_support": "Technical Support",
     "nav_features": "FEATURES",
     "nav_software": "SOFTWARE",
@@ -282,24 +278,21 @@
     "footer": {
       "terms": "Terms of Service",
       "privacy": "Privacy Policy",
-      "refund": "Refund Policy",
       "copyright": "© 2026 PG Karaoke Platinum.",
-      "merchant": "Lifetime B2B Professional License • Direct Support"
+      "merchant": "100% Freeware Desktop Suite • Direct Support"
     },
     "legal": {
       "terms_title": "Terms of Service",
       "privacy_title": "Privacy Policy",
-      "refund_title": "Refund Policy",
-      "terms_content": "Welcome to PG Karaoke Platinum. Use of the software implies acceptance of the lifetime B2B license.",
-      "privacy_content": "We only collect data necessary for license management.",
-      "refund_content": "14-day refund guarantee for technical issues."
+      "terms_content": "<p>Welcome to <strong>PG Karaoke Platinum</strong>.</p><p>PG Karaoke Platinum is distributed completely free of charge as <strong>Freeware</strong> (no subscriptions, no license fees) for Windows and macOS Apple Silicon.</p><p>The software is provided &ldquo;as is&rdquo;. Users are solely responsible for the audio, video, and karaoke tracks processed in their sessions.</p>",
+      "privacy_content": "<p><strong>PG Karaoke Platinum</strong> respects your privacy: the application is 100% freeware, runs <strong>offline</strong>, and requires no user account or license activation.</p><p>We do not collect, track, or sell personal data from desktop users. If you contact us via email for support or OEM inquiries, your email is used solely to reply to your message.</p>"
     },
-    "site_title": "PG Karaoke Platinum | AI Karaoke Director (Windows & macOS)",
-    "site_desc": "PG Karaoke Platinum: pro karaoke directing software with Demucs v4 AI stem separation, AI Virtual DJ and QR Web Server for Windows and macOS Apple Silicon.",
-    "btn_setup_win": "DOWNLOAD FOR WINDOWS (.EXE)",
-    "btn_setup_mac": "DOWNLOAD FOR MAC (APPLE SILICON)",
-    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • All-in-one",
-    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit)",
+    "site_title": "PG Karaoke Platinum | Free AI Karaoke Software (Windows & Mac)",
+    "site_desc": "Download PG Karaoke Platinum freeware: free offline AI karaoke software with Demucs v4 & RoFormer vocal remover, dual-deck DAW, CDG/KFN/MIDI/RSI support and QR web server for Windows and macOS.",
+    "btn_setup_win": "FREE DOWNLOAD FOR WINDOWS (.EXE)",
+    "btn_setup_mac": "FREE DOWNLOAD FOR MAC (APPLE SILICON)",
+    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • All-in-one • 100% Freeware",
+    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit) • 100% Freeware",
     "switch_to_win": "Using Windows? Download the .EXE installer",
     "switch_to_mac": "Using a Mac? Download for macOS Apple Silicon (.DMG)",
     "mac_guide_btn": "How to open on first launch (macOS)?",
@@ -330,10 +323,11 @@
     "feat_social_title": "Live Social Emoji & Ticker",
     "feat_social_desc": "TikTok-style live crowd emoji reactions on the big screen + customizable scrolling marquee.",
     "feat_lyrics_title": "Cloud Lyrics & Filler",
-    "feat_lyrics_desc": "Automatic synced lyrics lookup (LRCLib + OpenAI Whisper) and non-stop crossfade background music."
+    "feat_lyrics_desc": "Automatic synced lyrics lookup (LRCLib + OpenAI Whisper) and non-stop crossfade background music.",
+    "hero_seo_kicker": "FREE AI KARAOKE SOFTWARE • WINDOWS & MACOS"
   },
   "fr": {
-    "hero_stop": "NOUVELLE GÉNÉRATION V34.0 • WINDOWS & MACOS APPLE SILICON",
+    "hero_stop": "FREEWARE • NOUVELLE GÉNÉRATION V34.0 • WINDOWS & MACOS APPLE SILICON",
     "hero_title": "BIEN PLUS QU'UN LECTEUR.",
     "hero_accent": "UNE RÉGIE LIVE PILOTÉE PAR L'IA.",
     "hero_quote": "\"Dual-Deck avec DAW Apple Metal 60 FPS, séparation vocale RoFormer 4 canaux, CrazyMix Beat-Sync, jeux live et Tunnel 5G intégré.\"",
@@ -384,33 +378,30 @@
     "why_p1": "Natif Windows & macOS Apple Silicon : compilé arm64 Apple Metal 60 FPS et BASS 4-Canaux — zéro émulateur.",
     "why_p2": "Régie 100% Automatique : CrazyMix Beat-Sync, Auto-Level -14 LUFS, Tag Mute et DJ Virtuel gèrent tout.",
     "why_p3": "Public Acteur du Show : Réservations Tunnel 5G, Social Emojis live, Loto, Quiz et Concours de Chant.",
-    "why_p4": "Conçu pour la Scène : Format ouvert .RSI AES-256, sans abonnement imposé, contrôle total.",
+    "why_p4": "100% Freeware conçu pour la Scène : Format .RSI AES-256, sans abonnement, gratuit et contrôle total.",
     "footer_support": "Support Technique",
     "nav_features": "FONCTIONS",
     "nav_software": "LOGICIEL",
     "nav_support": "SUPPORT",
-    "btn_buy": "TÉLÉCHARGER",
+    "btn_buy": "TÉLÉCHARGER GRATUIT",
     "footer": {
       "terms": "Conditions",
       "privacy": "Confidentialité",
-      "refund": "Remboursement",
       "copyright": "© 2026 PG Karaoke Platinum.",
-      "merchant": "Licence Professionnelle Lifetime B2B • Support Direct"
+      "merchant": "100% Freeware Desktop Suite • Support Direct"
     },
     "legal": {
       "terms_title": "Conditions",
       "privacy_title": "Confidentialité",
-      "refund_title": "Remboursement",
-      "terms_content": "Bienvenue sur PG Karaoke Platinum. L'utilisation implique l'acceptation de la licence B2B.",
-      "privacy_content": "Données collectées uniquement pour la licence.",
-      "refund_content": "Remboursement sous 14 jours."
+      "terms_content": "<p>Bienvenue sur <strong>PG Karaoke Platinum</strong>.</p><p>PG Karaoke Platinum est distribué gratuitement en tant que logiciel <strong>Freeware</strong> (sans abonnement ni frais de licence) pour Windows et macOS Apple Silicon.</p><p>Le logiciel est fourni &laquo; en l&apos;état &raquo;. L&apos;utilisateur est seul responsable des fichiers multimédias utilisés.</p>",
+      "privacy_content": "<p><strong>PG Karaoke Platinum</strong> respecte votre vie privée : l&apos;application est 100% freeware, fonctionne <strong>hors ligne</strong> et ne nécessite aucun compte ni clé de licence.</p><p>Aucune donnée personnelle n&apos;est collectée par le logiciel. Les e-mails envoyés au support servent uniquement à vous répondre.</p>"
     },
-    "site_title": "PG Karaoke Platinum | Régie Karaoké & AI Studio (Windows & macOS)",
-    "site_desc": "PG Karaoke Platinum : logiciel professionnel de régie karaoké avec séparation IA Demucs v4, DJ Virtuel et serveur Web QR pour Windows et macOS Apple Silicon.",
-    "btn_setup_win": "TÉLÉCHARGER POUR WINDOWS (.EXE)",
-    "btn_setup_mac": "TÉLÉCHARGER POUR MAC (APPLE SILICON)",
-    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Tout-en-un",
-    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit)",
+    "site_title": "PG Karaoke Platinum | Logiciel Karaoké Gratuit IA (Win & Mac)",
+    "site_desc": "Téléchargez gratuitement PG Karaoke Platinum : logiciel de karaoké freeware avec séparation vocale IA Demucs v4 et RoFormer hors ligne, double platine, CDG/KFN/MIDI et serveur QR pour Windows et Mac.",
+    "btn_setup_win": "TÉLÉCHARGER GRATUIT WINDOWS (.EXE)",
+    "btn_setup_mac": "TÉLÉCHARGER GRATUIT MAC (APPLE SILICON)",
+    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Tout-en-un • 100% Freeware",
+    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit) • 100% Freeware",
     "switch_to_win": "Sur Windows ? Télécharger la version .EXE",
     "switch_to_mac": "Sur Mac ? Télécharger pour macOS Apple Silicon (.DMG)",
     "mac_guide_btn": "Comment ouvrir au premier lancement sur macOS ?",
@@ -441,10 +432,11 @@
     "feat_social_title": "Live Social Emoji & Ticker",
     "feat_social_desc": "Réactions emoji style TikTok projetées sur grand écran + bandeau défilant personnalisable.",
     "feat_lyrics_title": "Cloud Lyrics & Filler",
-    "feat_lyrics_desc": "Paroles synchronisées automatiques (LRCLib + Whisper) et musique d'ambiance en fondu continu."
+    "feat_lyrics_desc": "Paroles synchronisées automatiques (LRCLib + Whisper) et musique d'ambiance en fondu continu.",
+    "hero_seo_kicker": "LOGICIEL KARAOKÉ GRATUIT IA • WINDOWS & MACOS"
   },
   "de": {
-    "hero_stop": "NEUE GENERATION V34.0 • WINDOWS & MACOS APPLE SILICON",
+    "hero_stop": "FREEWARE • NEUE GENERATION V34.0 • WINDOWS & MACOS APPLE SILICON",
     "hero_title": "NICHT NUR EIN PLAYER.",
     "hero_accent": "EINE KI-BÜHNENREGIE DER ZUKUNFT.",
     "hero_quote": "\"Dual-Deck mit 60 FPS Apple Metal DAW, 4-Kanal RoFormer Stem-Trennung, CrazyMix Beat-Sync, Live-Publikumsspiele & 5G-Tunnel.\"",
@@ -495,33 +487,30 @@
     "why_p1": "Nativ Windows & macOS Apple Silicon: arm64 Build mit 60 FPS Apple Metal GPU & 4-Ch BASS — ohne Emulatoren.",
     "why_p2": "100% Automatische Regie: CrazyMix Beat-Sync, -14 LUFS Auto-Level, Tag Mute & KI-Host laufen von selbst.",
     "why_p3": "Publikum mittendrin: 5G-Tunnel Buchungen, Live Social Emojis, Bingo, Musik-Quiz & Gesangswettbewerb.",
-    "why_p4": "Für die Bühne gebaut: Offener .RSI AES-256 Standard, kein Abo-Zwang, volle Kontrolle.",
+    "why_p4": "100% Freeware für die Bühne: Offener .RSI AES-256 Standard, kein Abo, kostenlos und volle Kontrolle.",
     "footer_support": "Technischer Support",
     "nav_features": "FUNKTIONEN",
     "nav_software": "SOFTWARE",
     "nav_support": "SUPPORT",
-    "btn_buy": "KOSTENLOS TESTEN",
+    "btn_buy": "GRATIS DOWNLOAD",
     "footer": {
       "terms": "AGB",
       "privacy": "Datenschutz",
-      "refund": "Erstattung",
       "copyright": "© 2026 PG Karaoke Platinum.",
-      "merchant": "Lifetime B2B Profi-Lizenz • Direkter Support"
+      "merchant": "100% Freeware Desktop Suite • Direkter Support"
     },
     "legal": {
       "terms_title": "AGB",
       "privacy_title": "Datenschutz",
-      "refund_title": "Erstattung",
-      "terms_content": "Willkommen bei PG Karaoke Platinum. Die Nutzung beinhaltet die lebenslange B2B-Lizenz.",
-      "privacy_content": "Daten nur für Lizenzverwaltung.",
-      "refund_content": "14 Tage Rückgaberecht."
+      "terms_content": "<p>Willkommen bei <strong>PG Karaoke Platinum</strong>.</p><p>PG Karaoke Platinum wird kostenlos als <strong>Freeware</strong> (ohne Abo und ohne Lizenzgebühren) für Windows und macOS Apple Silicon bereitgestellt.</p><p>Die Software wird &bdquo;wie besehen&ldquo; zur Verfügung gestellt. Der Nutzer ist für die verwendeten Mediendateien selbst verantwortlich.</p>",
+      "privacy_content": "<p><strong>PG Karaoke Platinum</strong> schützt Ihre Privatsphäre: Die Software ist 100% Freeware, arbeitet <strong>offline</strong> und benötigt weder ein Konto noch einen Lizenzschlüssel.</p><p>Wir erheben keine personenbezogenen Daten über die Desktop-App. E-Mails an den Support werden nur zur Beantwortung genutzt.</p>"
     },
-    "site_title": "PG Karaoke Platinum | Karaoke-Regie & AI Studio (Windows & macOS)",
-    "site_desc": "PG Karaoke Platinum: Professionelle Karaoke-Software mit Demucs v4 KI-Separation, Virtuellem DJ und QR Web-Server für Windows und macOS Apple Silicon.",
-    "btn_setup_win": "FÜR WINDOWS LADEN (.EXE)",
-    "btn_setup_mac": "FÜR MAC LADEN (APPLE SILICON)",
-    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Alles inklusive",
-    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit)",
+    "site_title": "PG Karaoke Platinum | Kostenlose KI-Karaoke-Software (Win & Mac)",
+    "site_desc": "PG Karaoke Platinum kostenlos herunterladen: Freeware KI-Karaoke-Software mit Offline Demucs v4 & RoFormer Vocal-Remover, Dual-Deck DAW, CDG/KFN/MIDI und QR-Webserver für Windows & macOS.",
+    "btn_setup_win": "GRATIS FÜR WINDOWS LADEN (.EXE)",
+    "btn_setup_mac": "GRATIS FÜR MAC LADEN (APPLE SILICON)",
+    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Alles inklusive • 100% Freeware",
+    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit) • 100% Freeware",
     "switch_to_win": "Windows nutzen? .EXE Version herunterladen",
     "switch_to_mac": "Mac nutzen? Für macOS Apple Silicon laden (.DMG)",
     "mac_guide_btn": "Wie öffne ich die App beim ersten Start auf macOS?",
@@ -552,10 +541,11 @@
     "feat_social_title": "Live Social Emoji & Ticker",
     "feat_social_desc": "TikTok-ähnliche Live-Emojis des Publikums auf der Leinwand + anpassbarer Lauftext.",
     "feat_lyrics_title": "Cloud Lyrics & Filler",
-    "feat_lyrics_desc": "Automatische synchronisierte Songtexte (LRCLib + Whisper) & unterbrechungsfreie Hintergrundmusik."
+    "feat_lyrics_desc": "Automatische synchronisierte Songtexte (LRCLib + Whisper) & unterbrechungsfreie Hintergrundmusik.",
+    "hero_seo_kicker": "KOSTENLOSE KI-KARAOKE-SOFTWARE • WINDOWS & MACOS"
   },
   "pt": {
-    "hero_stop": "NOVA GERAÇÃO V34.0 • WINDOWS & MACOS APPLE SILICON",
+    "hero_stop": "FREEWARE • NOVA GERAÇÃO V34.0 • WINDOWS & MACOS APPLE SILICON",
     "hero_title": "NÃO É APENAS UM PLAYER.",
     "hero_accent": "É UMA RÉGIA DE PALCO COM IA.",
     "hero_quote": "\"Dual-Deck com DAW Apple Metal 60 FPS, separação vocal RoFormer de 4 canais, CrazyMix Beat-Sync, jogos ao vivo e Túnel 5G integrado.\"",
@@ -606,7 +596,7 @@
     "why_p1": "Nativo Windows e macOS Apple Silicon: compilado arm64 Apple Metal 60 FPS e BASS 4-Canais — zero emuladores.",
     "why_p2": "Régia 100% Automática: CrazyMix Beat-Sync, Auto-Level -14 LUFS, Tag Mute e DJ Virtual comandam o show.",
     "why_p3": "Público Protagonista: Reservas via Túnel 5G, Social Emojis ao vivo, Bingo, Quiz e Concurso de Canto.",
-    "why_p4": "Feito no Palco Real: Padrão aberto .RSI AES-256, sem mensalidades forçadas, controle total.",
+    "why_p4": "100% Freeware feito no Palco: Padrão aberto .RSI AES-256, zero mensalidades, gratuito e controle total.",
     "footer_support": "Suporte Técnico",
     "nav_features": "FUNÇÕES",
     "nav_software": "SOFTWARE",
@@ -615,24 +605,21 @@
     "footer": {
       "terms": "Termos",
       "privacy": "Privacidade",
-      "refund": "Reembolso",
       "copyright": "© 2026 PG Karaoke Platinum.",
-      "merchant": "Licença Profissional Lifetime B2B • Suporte Direto"
+      "merchant": "100% Freeware Desktop Suite • Suporte Direto"
     },
     "legal": {
       "terms_title": "Termos",
       "privacy_title": "Privacidade",
-      "refund_title": "Reembolso",
-      "terms_content": "Bem-vindo ao PG Karaoke Platinum. O uso implica aceitação da licença B2B vitalícia.",
-      "privacy_content": "Dados coletados apenas para licença.",
-      "refund_content": "Reembolso em 14 dias."
+      "terms_content": "<p>Bem-vindo ao <strong>PG Karaoke Platinum</strong>.</p><p>O PG Karaoke Platinum é distribuído gratuitamente como software <strong>Freeware</strong> (sem assinaturas nem taxas de licença) para Windows e macOS Apple Silicon.</p><p>O software é fornecido &ldquo;como está&rdquo;. O usuário é responsável pelos arquivos utilizados.</p>",
+      "privacy_content": "<p>O <strong>PG Karaoke Platinum</strong> respeita a sua privacidade: o aplicativo é 100% freeware, funciona <strong>offline</strong> e não exige conta ou chave de licença.</p><p>Não coletamos dados pessoais pelo aplicativo. E-mails de suporte são usados apenas para responder à sua solicitação.</p>"
     },
-    "site_title": "PG Karaoke Platinum | Direção Karaoke & AI Studio (Windows & macOS)",
-    "site_desc": "PG Karaoke Platinum: software profissional de karaoke com separação IA Demucs v4, DJ Virtual e Web Server QR para Windows e macOS Apple Silicon.",
-    "btn_setup_win": "BAIXAR PARA WINDOWS (.EXE)",
-    "btn_setup_mac": "BAIXAR PARA MAC (APPLE SILICON)",
-    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Tudo incluído",
-    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit)",
+    "site_title": "PG Karaoke Platinum | Software de Karaokê Grátis com IA (Win & Mac)",
+    "site_desc": "Baixe grátis PG Karaoke Platinum: software de karaokê freeware profissional com remoção vocal IA Demucs v4 e RoFormer offline, dual deck, CDG/KFN/MIDI e servidor QR para Windows e Mac.",
+    "btn_setup_win": "BAIXAR GRÁTIS PARA WINDOWS (.EXE)",
+    "btn_setup_mac": "BAIXAR GRÁTIS PARA MAC (APPLE SILICON)",
+    "os_badge_mac": "v34.0 • macOS Apple Silicon (M1 / M2 / M3 / M4 / A18 Pro) • Tudo incluído • 100% Freeware",
+    "os_badge_win": "v34.0 • Windows 10 / 11 (64-bit) • 100% Freeware",
     "switch_to_win": "Usa Windows? Baixar versão .EXE",
     "switch_to_mac": "Usa Mac? Baixar para macOS Apple Silicon (.DMG)",
     "mac_guide_btn": "Como abrir pela primeira vez no macOS?",
@@ -663,6 +650,7 @@
     "feat_social_title": "Live Social Emoji & Ticker",
     "feat_social_desc": "Reações emoji estilo TikTok do público no telão + faixa deslizante personalizável.",
     "feat_lyrics_title": "Cloud Lyrics & Filler",
-    "feat_lyrics_desc": "Busca automática de letras sincronizadas (LRCLib + Whisper) e música ambiente contínua."
+    "feat_lyrics_desc": "Busca automática de letras sincronizadas (LRCLib + Whisper) e música ambiente contínua.",
+    "hero_seo_kicker": "SOFTWARE DE KARAOKÊ GRÁTIS COM IA • WINDOWS & MACOS"
   }
 }

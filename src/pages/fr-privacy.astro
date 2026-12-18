@@ -6,7 +6,14 @@ const lang = "fr";
 const t = translations[lang];
 ---
 
-<Layout lang={lang} t={t}>
+<Layout
+  lang={lang}
+  t={t}
+  pageTitle={`${t.legal.privacy_title} | PG Karaoke Platinum`}
+  pageDesc={`${t.legal.privacy_title} - PG Karaoke Platinum Freeware`}
+  canonicalPath="/fr-privacy"
+  noindex={true}
+>
   <main class="max-w-4xl mx-auto px-6 py-32 text-gray-300 min-h-screen">
     <h1 class="text-4xl font-black text-white mb-8 border-b border-white/10 pb-4 uppercase tracking-tight">
       {t.legal.privacy_title}

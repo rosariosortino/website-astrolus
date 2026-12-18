@@ -1,23 +1,107 @@
 ---
 import AppFooter from "../components/AppFooter.astro";
 import AppHeader from "../components/AppHeader.astro";
-const { lang = "it", t } = Astro.props;
-const title = t?.site_title || "PG Karaoke Platinum | Regia Karaoke & AI Studio";
-const desc = t?.site_desc || "PG Karaoke Platinum per Windows e macOS Apple Silicon.";
+
+const {
+  lang = "it",
+  t,
+  pageTitle = "",
+  pageDesc = "",
+  canonicalPath = "",
+  noindex = false,
+  isHome = false,
+} = Astro.props;
+
+const baseUrl = "https://pgkaraokeplatinum.com";
+const defaultPath = lang === "it" ? "/" : `/${lang}`;
+const rawPath = canonicalPath || defaultPath;
+const cleanPath = rawPath === "/" ? "/" : rawPath.replace(/\/+$/, "");
+const canonicalUrl = `${baseUrl}${cleanPath}`;
+
+const title = pageTitle || t?.site_title || "PG Karaoke Platinum | Free AI Karaoke Software";
+const desc = pageDesc || t?.site_desc || "Free offline AI karaoke software for Windows and macOS Apple Silicon.";
+
+const ogLocales: Record<string, string> = {
+  it: "it_IT",
+  en: "en_US",
+  es: "es_ES",
+  fr: "fr_FR",
+  de: "de_DE",
+  pt: "pt_PT",
+};
+const ogLocale = ogLocales[lang] || "en_US";
+
+const softwareSchema = !noindex
+  ? {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: "PG Karaoke Platinum",
+      applicationCategory: "MultimediaApplication",
+      applicationSubCategory: "Karaoke Software",
+      operatingSystem: "Windows 10, Windows 11, macOS Apple Silicon",
+      softwareVersion: "34.0",
+      url: canonicalUrl,
+      image: `${baseUrl}/console-master.jpg`,
+      screenshot: `${baseUrl}/console-master.jpg`,
+      description: desc,
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "EUR",
+        availability: "https://schema.org/InStock",
+      },
+      featureList: [
+        "Freeware Offline Karaoke Software",
+        "AI Vocal Remover & 4-Channel Stems (Demucs v4, BS-RoFormer, Mel-Band RoFormer)",
+        "Dual-Deck DAW 60 FPS (Apple Metal / OpenGL)",
+        "CrazyMix Beat-Sync & -14 LUFS Auto-Level",
+        "CDG, KFN, KAR, MIDI (SF2), MP4, MKV & AES-256 .RSI support",
+        "QR Web Server with 5G Tunnel & Live Crowd Games",
+      ],
+    }
+  : null;
 ---
 <!DOCTYPE html>
 <html lang={lang} class="dark">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="icon" type="image/png" href="/logo-platinum.png" />
 		<title>{title}</title>
 		<meta name="description" content={desc} />
+		<meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"} />
+		<link rel="canonical" href={canonicalUrl} />
+
+		{isHome && (
+			<>
+				<link rel="alternate" hreflang="it" href={`${baseUrl}/`} />
+				<link rel="alternate" hreflang="en" href={`${baseUrl}/en`} />
+				<link rel="alternate" hreflang="es" href={`${baseUrl}/es`} />
+				<link rel="alternate" hreflang="fr" href={`${baseUrl}/fr`} />
+				<link rel="alternate" hreflang="de" href={`${baseUrl}/de`} />
+				<link rel="alternate" hreflang="pt" href={`${baseUrl}/pt`} />
+				<link rel="alternate" hreflang="x-default" href={`${baseUrl}/en`} />
+			</>
+		)}
+
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={desc} />
+		<meta property="og:url" content={canonicalUrl} />
+		<meta property="og:image" content={`${baseUrl}/console-master.jpg`} />
+		<meta property="og:locale" content={ogLocale} />
 		<meta property="og:site_name" content="PG Karaoke Platinum" />
 		<meta property="og:type" content="website" />
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={desc} />
+		<meta name="twitter:image" content={`${baseUrl}/console-master.jpg`} />
+
+		{softwareSchema && (
+			<script type="application/ld+json" set:html={JSON.stringify(softwareSchema)}></script>
+		)}
+
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet" />
 	</head>
 	<body class="bg-[#050505] text-white antialiased">
 		<AppHeader lang={lang} t={t} />
