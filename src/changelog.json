@@ -38,6 +38,11 @@
   ],
   "macos": [
     {
+      "version": "35.0",
+      "date": "2026-12-20",
+      "notes": "• ottimizzato MVSEP per velocizzare la creazione delle basi e fix convertitore\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "34.0",
       "date": "2026-12-18",
       "notes": "• Studio Band potenziato con songbook e accordi e spartiti professionali\n• Ottimizzazioni generali prestazioni"
