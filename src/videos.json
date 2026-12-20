@@ -7,5 +7,14 @@
     "type": "youtube",
     "url": "https://www.youtube.com/embed/7F8fRinhZYs",
     "thumbnail": "https://i.ytimg.com/vi/7F8fRinhZYs/hqdefault.jpg"
+  },
+  {
+    "id": "vid_1797794822",
+    "title": "Come ceare le tue basi Karaoke",
+    "description": "crea le tue basi  in 1 minuto dal video originale con voce guida e cori separati ed indipendenti!!",
+    "category": "Studio Band",
+    "type": "r2_mp4",
+    "url": "https://download.youtubekaraokeplayerpro.com/videos/creazione_basi_karaoke.mp4",
+    "thumbnail": "/console-master.jpg"
   }
 ]
