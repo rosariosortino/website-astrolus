@@ -43,6 +43,11 @@
   ],
   "macos": [
     {
+      "version": "36.0",
+      "date": "2026-12-22",
+      "notes": "• Potenziata funzione one click che adesso salva il progetto per eventuali modifiche ed in caso di utilizzo mvsep il caricamento è istantaneo.\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "35.0",
       "date": "2026-12-20",
       "notes": "• ottimizzato MVSEP per velocizzare la creazione delle basi e fix convertitore\n• Ottimizzazioni generali prestazioni"
