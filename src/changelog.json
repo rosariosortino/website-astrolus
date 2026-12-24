@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "37.0",
+      "date": "2026-12-24",
+      "notes": "• One Click migliorato la comparazione testo scaricato con analisi traccia vocale ed autocorrezione.\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "36.0",
       "date": "2026-12-22",
       "notes": "• Potenziata funzione one click che adesso salva il progetto per eventuali modifiche ed in caso di utilizzo mvsep il caricamento è istantaneo.\n• Ottimizzazioni generali prestazioni"
