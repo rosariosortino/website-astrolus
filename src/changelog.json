@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "38.0",
+      "date": "2026-12-25",
+      "notes": "• migliorato riconoscimento del testo cantato e matching\n• Migliorata stabilità ei download\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "37.0",
       "date": "2026-12-24",
       "notes": "• One Click migliorato la comparazione testo scaricato con analisi traccia vocale ed autocorrezione.\n• Ottimizzazioni generali prestazioni"
@@ -44,11 +49,6 @@
       "version": "29.0",
       "date": "2026-12-14",
       "notes": "• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
-    },
-    {
-      "version": "28.0",
-      "date": "2026-12-14",
-      "notes": "• Aggiunto Studio-Band\n• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
     }
   ],
   "macos": [
