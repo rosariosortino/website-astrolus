@@ -3,7 +3,7 @@
     {
       "version": "38.0",
       "date": "2026-12-25",
-      "notes": "• migliorato riconoscimento del testo cantato e matching\n• Migliorata stabilità ei download\n• Ottimizzazioni generali prestazioni"
+      "notes": "• migliorato riconoscimento del testo cantato e matching\n• Migliorata stabilità dei download\n• Ottimizzazioni generali prestazioni"
     },
     {
       "version": "37.0",
@@ -54,7 +54,7 @@
   "macos": [
     {
       "version": "38.0",
-      "date": "2026-12-26",
+      "date": "2026-12-25",
       "notes": "• migliorato riconoscimento del testo cantato e matching\n• Migliorata stabilità dei download\n• Ottimizzazioni generali prestazioni"
     },
     {
