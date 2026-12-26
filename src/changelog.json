@@ -3,7 +3,7 @@
     {
       "version": "38.1",
       "date": "2026-12-26",
-      "notes": "• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
+      "notes": "• Migliorato riconoscimento del testo cantato e matching\n• Ottimizzazioni generali prestazioni"
     },
     {
       "version": "38.0",
