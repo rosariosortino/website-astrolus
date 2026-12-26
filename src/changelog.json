@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "38.1",
+      "date": "2026-12-26",
+      "notes": "• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
+    },
+    {
       "version": "38.0",
       "date": "2026-12-25",
       "notes": "• migliorato riconoscimento del testo cantato e matching\n• Migliorata stabilità dei download\n• Ottimizzazioni generali prestazioni"
@@ -44,11 +49,6 @@
       "version": "30.0",
       "date": "2026-12-15",
       "notes": "• nuova funzionalità di creazione basi .kfn\n• Migliorata la funzione oneclick con sincro ferreo utilizzando MVSEP ensamble\n• Ottimizzazioni generali prestazioni"
-    },
-    {
-      "version": "29.0",
-      "date": "2026-12-14",
-      "notes": "• Tombola Live migliorata: anti-doppioni dispositivo, QR nascondibile e alta leggibilità\n• Migliorata stabilità audio multitraccia\n• Ottimizzazioni generali prestazioni"
     }
   ],
   "macos": [
