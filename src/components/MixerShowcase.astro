@@ -1,0 +1,105 @@
+---
+import mixerChangelog from "../mixer_changelog.json";
+const { lang = "it", t } = Astro.props;
+const winEntries = Array.isArray(mixerChangelog?.windows) ? mixerChangelog.windows.slice(0, 3) : [];
+const latestVer = winEntries[0]?.version || "1.0";
+const features = [
+  { icon: "🎛️", title: t.mixer_f1_t, desc: t.mixer_f1_d },
+  { icon: "⚡", title: t.mixer_f2_t, desc: t.mixer_f2_d },
+  { icon: "🎙️", title: t.mixer_f3_t, desc: t.mixer_f3_d },
+  { icon: "📱", title: t.mixer_f4_t, desc: t.mixer_f4_d },
+  { icon: "📊", title: t.mixer_f5_t, desc: t.mixer_f5_d },
+  { icon: "🌈", title: t.mixer_f6_t, desc: t.mixer_f6_d },
+  { icon: "🔊", title: t.mixer_f7_t, desc: t.mixer_f7_d },
+  { icon: "💾", title: t.mixer_f8_t, desc: t.mixer_f8_d },
+  { icon: "🔗", title: t.mixer_f9_t, desc: t.mixer_f9_d },
+  { icon: "🩺", title: t.mixer_f10_t, desc: t.mixer_f10_d },
+  { icon: "🔀", title: t.mixer_f11_t, desc: t.mixer_f11_d },
+  { icon: "🔑", title: t.mixer_f12_t, desc: t.mixer_f12_d },
+];
+const specTags = String(t.mixer_specs || "BEHRINGER XR18 · X-TOUCH · 18×18 ASIO · 100-BIN RTA · 64 SCENES .SCN")
+  .split("·")
+  .map((s) => s.trim())
+  .filter(Boolean);
+---
+<section id="mixer" class="relative py-24 bg-[#060911] border-y border-[#00E5FF]/20 overflow-hidden scroll-mt-24">
+  <div class="absolute inset-0 pointer-events-none opacity-25">
+    <div class="w-[560px] h-[560px] rounded-full bg-[#00E5FF]/20 blur-[150px] absolute -top-24 -left-24"></div>
+    <div class="w-[560px] h-[560px] rounded-full bg-[#00E676]/15 blur-[150px] absolute -bottom-24 -right-24"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-4xl mx-auto mb-10">
+      <p class="text-[#00E5FF] font-black text-[11px] md:text-xs uppercase tracking-[0.28em] mb-2">
+        {t.mixer_seo_kicker}
+      </p>
+      <p class="text-[#00E676] font-black text-xs md:text-sm uppercase tracking-[0.3em] mb-3">
+        {t.mixer_badge}
+      </p>
+      <h2 class="text-3xl md:text-5xl font-black italic uppercase tracking-tighter text-white mb-5">
+        {t.mixer_title}
+      </h2>
+      <p class="text-gray-300 text-base md:text-lg leading-relaxed">
+        {t.mixer_sub}
+      </p>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-2 mb-10">
+      {specTags.map((tag) => (
+        <span class="px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-[#0c1424] border border-[#00E5FF]/30 text-[#7dd3fc]">
+          {tag}
+        </span>
+      ))}
+    </div>
+
+    <div class="relative rounded-3xl overflow-hidden border-2 border-[#00E5FF]/45 shadow-[0_0_95px_rgba(0,229,255,0.2)] mb-12 bg-[#0a0f18]">
+      <img
+        src="/mixer-console.jpg"
+        alt="PG Digital Mixer Platinum — Behringer XR18 Flagship Control Console with FaderGlow, RTA & X-Touch"
+        class="w-full h-auto block"
+        loading="lazy"
+      />
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+      {features.map((f) => (
+        <div class="p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#00E5FF]/55 hover:bg-white/[0.05] transition">
+          <div class="text-2xl mb-3">{f.icon}</div>
+          <h3 class="text-white font-black uppercase tracking-tight text-base mb-2">{f.title}</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">{f.desc}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center mb-10">
+      <a
+        href={`https://download.youtubekaraokeplayerpro.com/mixer/PG_Digital_Mixer_Setup.exe?v=${latestVer}`}
+        class="inline-flex items-center justify-center px-10 h-14 border-2 border-[#00E676] bg-[#00E676] text-black font-black uppercase tracking-widest text-sm md:text-base hover:shadow-[0_0_50px_rgba(0,230,118,0.6)] hover:scale-105 transition"
+      >
+        🎛️ {t.mixer_btn_dl}
+      </a>
+      <p class="text-[#00E5FF] text-xs font-bold tracking-widest uppercase mt-4">
+        {t.mixer_os_note}
+      </p>
+    </div>
+
+    {winEntries.length > 0 && (
+      <div class="max-w-3xl mx-auto rounded-2xl bg-[#0b111d] border border-white/10 p-6">
+        <div class="text-xs font-black uppercase tracking-[0.25em] text-[#FFD700] mb-4">
+          📜 {t.mixer_cl_title}
+        </div>
+        <div class="space-y-4">
+          {winEntries.map((item) => (
+            <div class="border-l-2 border-[#00E676] pl-4">
+              <div class="flex items-center gap-3 mb-1">
+                <span class="text-white font-black text-sm">v{item.version}</span>
+                <span class="text-gray-500 text-xs">{item.date}</span>
+              </div>
+              <p class="text-gray-300 text-xs md:text-sm whitespace-pre-line leading-relaxed">{item.notes}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+  </div>
+</section>

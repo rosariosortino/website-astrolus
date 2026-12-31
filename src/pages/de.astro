@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import HeroSection from "../components/HeroSection.astro";
 import ProductShowcase from "../components/ProductShowcase.astro";
 import StudioBandShowcase from "../components/StudioBandShowcase.astro";
+import MixerShowcase from "../components/MixerShowcase.astro";
 import VideoSection from "../components/VideoSection.astro";
 import Features from "../components/Features.astro";
 import CallToAction from "../components/CallToAction.astro";
@@ -16,6 +17,7 @@ const t = translations[lang];
     <HeroSection lang={lang} t={t} />
     <ProductShowcase />
     <StudioBandShowcase lang={lang} t={t} />
+    <MixerShowcase lang={lang} t={t} />
     <VideoSection lang={lang} />
     <Features t={t} />
     <CallToAction t={t} />

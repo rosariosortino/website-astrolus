@@ -1,0 +1,10 @@
+{
+  "windows": [
+    {
+      "version": "1.0",
+      "date": "2026-12-31",
+      "notes": "• First public release of PG Digital Mixer Platinum v1.0 (100% Standalone 64-bit)\n• 21ch Behringer XR18 control console with FaderGlow, X-Touch / Mini & Keyboard Learn\n• Anti-Feedback Pro, 100-bin RTA & 31-band automatic Room Auto-EQ\n• 18ch ASIO Studio Band, Virtual Soundcheck & isolated Offline Sandbox\n• Personal Monitor QR (/mon/1..6) with built-in Cloudflare 4G/5G Tunnel\n• 4-slot 19\" FX Rack, Main LR Limiter, 64 Scenes (.SCN/.CHN/.EFX), G-View & Focus Mix\n• Easy Hub Pre-Flight Audit, SPL Governor, I/O Matrix & 2-Way Crossover\n• Free 1-click email activation, 6 languages, 4K/iPad scaling & built-in Update Center"
+    }
+  ],
+  "macos": []
+}
