@@ -6,5 +6,11 @@
       "notes": "• First public release of PG Digital Mixer Platinum v1.0 (100% Standalone 64-bit)\n• 21ch Behringer XR18 control console with FaderGlow, X-Touch / Mini & Keyboard Learn\n• Anti-Feedback Pro, 100-bin RTA & 31-band automatic Room Auto-EQ\n• 18ch ASIO Studio Band, Virtual Soundcheck & isolated Offline Sandbox\n• Personal Monitor QR (/mon/1..6) with built-in Cloudflare 4G/5G Tunnel\n• 4-slot 19\" FX Rack, Main LR Limiter, 64 Scenes (.SCN/.CHN/.EFX), G-View & Focus Mix\n• Easy Hub Pre-Flight Audit, SPL Governor, I/O Matrix & 2-Way Crossover\n• Free 1-click email activation, 6 languages, 4K/iPad scaling & built-in Update Center"
     }
   ],
-  "macos": []
+  "macos": [
+    {
+      "version": "2.0",
+      "date": "2027-01-01",
+      "notes": "• First native macOS Apple Silicon (arm64) release — PG Digital Mixer Platinum v2.0 (100% Standalone, zero Python / Homebrew / XR18 driver required — CoreAudio 18×18 Plug & Play!)\n• New 2-PC MASTER ↔ SLAVE Remote Ecosystem (Stage PC + FOH 24\"/Touch, single-window mode, UDP auto-discovery with multi-NIC fix, manual MASTER IP fallback, local X-Touch / X-Touch Mini / USB Keyboard control, zero double load on XR18)\n• First-Launch Language Picker (6 languages, default English, saved permanently) + SLAVE Remote Mode available without registration\n• Synced X-Touch LCD ↔ GUI Encoder Mode Colors (default GAIN in Red, LOWCUT Blue, GATE Green, COMP Yellow, EQ Cyan, PAN White, with 2s live value flash on Scribble Strips)\n• Bundled native arm64 Cloudflare Tunnel (cloudflared) for QR Personal Monitor (/mon/1..6) over 4G/5G/Wi-Fi\n• Native macOS integration: Finder dialogs, Chrome app-window launch & codesign strict verification\n• Full 21ch Behringer XR18 suite: Anti-Feedback Pro, 100-bin RTA, 31-band Room Auto-EQ, 18ch Studio Band / VSC, Offline Sandbox, 4-slot 19\" FX Rack, 64 Scenes (.SCN/.CHN/.EFX), G-View, Focus Mix, 2-Way Crossover & Update Center"
+    }
+  ]
 }
