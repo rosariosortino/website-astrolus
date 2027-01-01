@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "2.1",
+      "date": "2027-01-01",
+      "notes": "• Cross-platform source parity with macOS v2.1 (bundled SSL certifi + system CA fallback for activation & Update Center)\n• Clean auto-shutdown on window close + topbar ⏻ Quit button next to G-View (zero hanging background processes)\n• 2-PC MASTER ↔ SLAVE Remote Ecosystem (single-window mode, UDP 5056 multi-NIC fix, manual MASTER IP memory, local X-Touch / Mini / USB Keyboard control)\n• First-Launch Language Picker (6 languages, default English) + Synced X-Touch LCD ↔ GUI Encoder Mode Colors (default GAIN)"
+    },
+    {
       "version": "2.0",
       "date": "2027-01-01",
       "notes": "• PG Digital Mixer Platinum v2.0 (100% Standalone 64-bit — Windows / macOS Parity)\n• New 2-PC MASTER ↔ SLAVE Remote Ecosystem (Stage PC + FOH 24\"/Touch, single-window mode, UDP auto-discovery with multi-NIC fix, manual MASTER IP memory, local X-Touch / Mini / USB Keyboard control, zero double load on XR18)\n• First-Launch Language Picker (6 languages, default English, saved permanently) + SLAVE Remote Mode available without registration\n• Synced X-Touch LCD ↔ GUI Encoder Mode Colors (default GAIN in Red, LOWCUT Blue, GATE Green, COMP Yellow, EQ Cyan, PAN White, with 2s live value flash on Scribble Strips)\n• Frozen .exe stability hardened: anti-loop guard, runtime log & Single-Instance Mutex\n• Full Update Center in English (clickable version badge, License modal & Setup/Net diagnostics)"
