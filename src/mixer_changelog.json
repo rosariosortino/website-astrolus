@@ -1,6 +1,11 @@
 {
   "windows": [
     {
+      "version": "2.0",
+      "date": "2027-01-01",
+      "notes": "• PG Digital Mixer Platinum v2.0 (100% Standalone 64-bit — Windows / macOS Parity)\n• New 2-PC MASTER ↔ SLAVE Remote Ecosystem (Stage PC + FOH 24\"/Touch, single-window mode, UDP auto-discovery with multi-NIC fix, manual MASTER IP memory, local X-Touch / Mini / USB Keyboard control, zero double load on XR18)\n• First-Launch Language Picker (6 languages, default English, saved permanently) + SLAVE Remote Mode available without registration\n• Synced X-Touch LCD ↔ GUI Encoder Mode Colors (default GAIN in Red, LOWCUT Blue, GATE Green, COMP Yellow, EQ Cyan, PAN White, with 2s live value flash on Scribble Strips)\n• Frozen .exe stability hardened: anti-loop guard, runtime log & Single-Instance Mutex\n• Full Update Center in English (clickable version badge, License modal & Setup/Net diagnostics)"
+    },
+    {
       "version": "1.0",
       "date": "2026-12-31",
       "notes": "• First public release of PG Digital Mixer Platinum v1.0 (100% Standalone 64-bit)\n• 21ch Behringer XR18 control console with FaderGlow, X-Touch / Mini & Keyboard Learn\n• Anti-Feedback Pro, 100-bin RTA & 31-band automatic Room Auto-EQ\n• 18ch ASIO Studio Band, Virtual Soundcheck & isolated Offline Sandbox\n• Personal Monitor QR (/mon/1..6) with built-in Cloudflare 4G/5G Tunnel\n• 4-slot 19\" FX Rack, Main LR Limiter, 64 Scenes (.SCN/.CHN/.EFX), G-View & Focus Mix\n• Easy Hub Pre-Flight Audit, SPL Governor, I/O Matrix & 2-Way Crossover\n• Free 1-click email activation, 6 languages, 4K/iPad scaling & built-in Update Center"
